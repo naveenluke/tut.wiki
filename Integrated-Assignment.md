@@ -144,7 +144,7 @@ First create a file that lists our 6 expression files, then view that file, then
 
 **Q13.)** What plots can you generate to help you visualize this gene expression profile?
 
-| [[Previous Section\|Solutions]]  | [[This Section\|Integrated-Assignment]]         | [[Next Section\|Proposed-Improvements]]          |
-|:-------------------------------:|:----------------------------------:|:---------------------:|
-| [[Practical Exercise Solutions\|Solutions]]         | [[Integrated Assignment\|Integrated-Assignment]] |  [[Proposed Improvements\|Proposed-Improvements]] |
+| [[Previous Section\|Solutions]]  | [[This Section\|Integrated-Assignment]]         | 
+|:-------------------------------:|:----------------------------------:|
+| [[Practical Exercise Solutions\|Solutions]]         | [[Integrated Assignment\|Integrated-Assignment]] |  
 
