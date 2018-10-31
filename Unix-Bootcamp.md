@@ -875,9 +875,9 @@ cat file.txt | sed 's/Chr1/Chromosome 1/' > file2.txt
 ---
 
 
-| [[Previous Section\|Logging-into-Amazon-Cloud]]          | [[This Section\|Unix-Bootcamp]]  | [[Next Section\|Environment]] |
+| [[This Section\|Unix-Bootcamp]]  | [[Next Section\|Environment]] |
 |:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
-| [[Logging-into-Amazon-Cloud\|Logging-into-Amazon-Cloud]] | [[Unix Bootcamp\|Unix-Bootcamp]] | [[Environment\|Environment]]  |
+|  [[Unix Bootcamp\|Unix-Bootcamp]] | [[Environment\|Environment]]  |
 
 
 
