@@ -2,11 +2,7 @@
 <ol start="0">
   <li><strong>Module 0 - Introduction and Cloud Computing</strong></li>
   <ol start="i">
-    <li>[[Authors|Authors]]</li>
-    <li>[[Citation and Supplementary Materials|Citation]]</li>
     <li>[[Syntax|Syntax]]</li>
-    <li>[[Intro to AWS Cloud Computing|Intro-to-AWS-Cloud-Computing]]</li>
-    <li>[[Logging into Amazon Cloud|Logging-into-Amazon-Cloud]]</li>
     <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
     <li>[[Environment|Environment]]</li>
     <li>[[Resources|Resources]]</li>
