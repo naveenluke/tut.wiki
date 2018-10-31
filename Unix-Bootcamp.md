@@ -875,9 +875,9 @@ cat file.txt | sed 's/Chr1/Chromosome 1/' > file2.txt
 ---
 
 
-| [[This Section\|Unix-Bootcamp]]  | [[Next Section\|Environment]] |
-|:-------------------------------------------------------:|:-------------------------------:|:----------------------------:|
-|  [[Unix Bootcamp\|Unix-Bootcamp]] | [[Environment\|Environment]]  |
+|[[This Section\|Unix-Bootcamp]]  | [[Next Section\|Environment]]|
+|:-------------------------------:|:----------------------------:|
+|[[Unix Bootcamp\|Unix-Bootcamp]] | [[Environment\|Environment]] |
 
 
 
