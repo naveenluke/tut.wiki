@@ -34,34 +34,12 @@
     <li>[[Differential Expression|Differential-Expression]]</li>
     <li>[[DE Visualization|DE-Visualization]]</li>
   </ol>
-  <li><strong>Module 4 - Alignment Free Expression Estimation</strong></li>
-  <ol start="i">  
-    <li>[[Kallisto for Reference-Free Abundance Estimation|Kallisto]]</li>
-  </ol>
-  <li><strong>Module 5 - Isoform Discovery and Alternative Expression</strong></li>
-  <ol start="i">  
-    <li>[[Reference Guided Transcript Assembly|Reference-Guided-Transcript-Assembly]]</li>
-    <li>[[de novo Transcript Assembly|de-novo-Transcript-Assembly]]</li>
-    <li>[[Transcript Assembly Merge|Transcript-Assembly-Merge]]</li>
-    <li>[[Differential Splicing|Differential-Splicing]]</li>
-    <li>[[Splicing Visualization|Transcript-Assembly-Visualization]]</li>
-  </ol>
-  <li><strong>Module 6 - De novo transcript reconstruction</strong></li>
-  <ol start="i">  
-    <li>[[De novo RNA-Seq Assembly and Analysis Using Trinity|Trinity-Assembly-And-Analysis]]</li>
-  </ol>
-  <li><strong>Module 7 - Functional Annotation of Transcripts</strong></li>
-  <ol start="i">  
-    <li>[[Functional Annotation of Assembled Transcripts Using Trinotate|Trinotate-Functional-Annotation]]</li>
-  </ol>
+
   <li><strong>Appendix</strong></li>
   <ol start="i">  
     <li>[[Saving Results|Saving-Your-Results]]</li>
     <li>[[Abbreviations|Abbreviations]]</li>
-    <li>[[Lectures|Lectures]]</li>
     <li>[[Practical Exercise Solutions|Solutions]]</li>
     <li>[[Integrated Assignment|Integrated-Assignment]]</li>
-    <li>[[Proposed Improvements|Proposed-Improvements]]</li>
-    <li>[[AWS Setup|AWS-Setup]]</li>
   </ol>
 </ol>
