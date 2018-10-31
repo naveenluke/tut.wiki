@@ -1,6 +1,6 @@
 ## Table of Contents
 <ol start="0">
-  <li><strong>Module 0 - Introduction and Cloud Computing</strong></li>
+  <li><strong>Module 0 - Unix and R Bootcamp</strong></li>
   <ol start="i">
     <li>[[Syntax|Syntax]]</li>
     <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
