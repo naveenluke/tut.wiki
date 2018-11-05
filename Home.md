@@ -1,6 +1,6 @@
 ## Table of Contents
 <ol start="0">
-  <li><strong>Module 0 - Unix and R Bootcamp</strong></li>
+  <li><strong>Module 0 - Introduction to Unix and R</strong></li>
   <ol start="i">
     <li>[[Unix and R Bootcamp|Unix-Bootcamp]]</li>
     <li>[[Environment|Environment]]</li>
