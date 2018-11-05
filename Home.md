@@ -2,7 +2,7 @@
 <ol start="0">
   <li><strong>Module 0 - Unix and R Bootcamp</strong></li>
   <ol start="i">
-    <li>[[Unix Bootcamp|Unix-Bootcamp]]</li>
+    <li>[[Unix and R Bootcamp|Unix and R Bootcamp]]</li>
     <li>[[Environment|Environment]]</li>
     <li>[[Resources|Resources]]</li>
   </ol>
