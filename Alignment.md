@@ -128,7 +128,7 @@ Assignment: Perform some alignments on additional read data sets. Align the read
 * Which columns of the BAM file can be viewed to determine the style of sorting?
 * What command can you use to view only the BAM header?
 
-Solution: When you are ready you can check your approach against the [Solutions](https://github.com/griffithlab/rnaseq_tutorial/wiki/Solutions#practical-exercise-6---alignment)
+Solution: When you are ready you can check your approach against the [Solutions](https://github.com/naveenluke/tut/wiki/Solutions#practical-exercise-6---alignment)
 
 ---
 
