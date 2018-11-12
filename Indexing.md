@@ -22,7 +22,7 @@ To create an index for all chromosomes instead of just chr22 you would do the fo
 
 **NOTE:** The below example does **NOT** take advantage of adding the splice sites and exons to the index. If desired, you would make those files using the full GTF and add them to the command using the appropriate options.
 
-**WARNING:** In order to index the entire human genome, HISAT2 requires 160GB of RAM. Your AWS instance size will run out of RAM.
+**WARNING:** In order to index the entire human genome, HISAT2 requires 160GB of RAM.
 
 ```bash
 
