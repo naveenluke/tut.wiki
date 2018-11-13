@@ -15,15 +15,13 @@ Increasingly, the raw output of biological research exists as _in silico_ data, 
 
 Directory or Folder paths to work on
 
-`/home/ubuntu/Desktop/Unix_and_R basics`
-
-`/home/ubuntu/Desktop/QC`
+`/home/workshop/Unix_and_R basics`
 
 #### Access the Directories
 
 `Ctrl + alt + t`
 
-`cd Desktop/Unix_and_R_basics`
+`cd Unix_and_R_basics`
 
 
 `ls`						&rarr;List directory contents
