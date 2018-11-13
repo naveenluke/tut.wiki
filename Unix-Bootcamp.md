@@ -37,20 +37,22 @@ Directory or Folder paths to work on
 
 `cd ..`						      &rarr;Go back to previous directory
 
+touch file1       &rarr;Create a sample file
+
 `cp file1 file2`        &rarr;Copy file1 and paste contents to file 2
 
 `mv file1 file2`        &rarr;Move or rename file1 to file2
 
-`rm file`               &rarr;Remove file
+`rm file1`               &rarr;Remove file1
+
+`mkdir directory`      &rarr;Create directory
 
 `rmdir directory`       &rarr;Remove directory
-
-`grep 'keyword' file`   &rarr;Search a file for keywords
 
 
 #### Try this out
 
-`cd /home/ubuntu/Desktop/Unix_and_ R_basics`
+`cd Unix_and_ R_basics`
 
 `grep '35' decimal.txt > new_decimal.txt`       &rarr;Create a file with the matched lines
 
@@ -110,7 +112,7 @@ Directory or Folder paths to work on
 
 `cat data.txt | sed 's/t/T/'`	 	          &rarr;Substitute
 
-`cat data.txt`
+`cat data.txt`       &rarr;show contents of the file in the terminal
 
 `sed -i 's/t/T/g' data.txt`   			      &rarr;Change original file
 
