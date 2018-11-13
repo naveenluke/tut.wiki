@@ -37,7 +37,7 @@ Directory or Folder paths to work on
 
 `cd ..`						      &rarr;Go back to previous directory
 
-touch file1       &rarr;Create a sample file
+`touch file1`       &rarr;Create a sample file
 
 `cp file1 file2`        &rarr;Copy file1 and paste contents to file 2
 
