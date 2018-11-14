@@ -126,7 +126,9 @@ Directory or Folder paths to work on
 
 `cat data_new.txt`
 
+### Download a file from web
 
+`wget https://raw.githubusercontent.com/naveenluke/tut/master/msleep.csv`
 
 # R basics (Hands-on)
 
@@ -185,11 +187,6 @@ x[ x > 6 ] = 0
 x
 ```
 
-Import files (CSV)
-```R
-MyData<-read.csv(file="simple.csv", header=TRUE, sep=",")
-```
-
 String function
 ```R
 s <- c("apple", "banana", "lychee")
@@ -208,6 +205,11 @@ Calling function from other functions - Composition
 ```R
 sumsq = function(x) sum(square(x))
 sumsq(1:10)
+```
+
+Import files (CSV)
+```R
+MyData<-read.csv(file="msleep.csv", header=TRUE, sep=",")
 ```
 
 
