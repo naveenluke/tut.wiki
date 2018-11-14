@@ -37,13 +37,13 @@ Directory or Folder paths to work on
 
 `cd ..`						      &rarr;Go back to previous directory
 
-`touch file1`       &rarr;Create a sample file
+`touch file`       &rarr;Create a sample file
 
-`cp file1 file2`        &rarr;Copy file1 and paste contents to file 2
+`cp file file1`        &rarr;Copy file and paste contents to file 1
 
 `mv file1 file2`        &rarr;Move or rename file1 to file2
 
-`rm file1`               &rarr;Remove file1
+`rm file2`               &rarr;Remove file2
 
 `mkdir directory`      &rarr;Create directory
 
