@@ -19,32 +19,31 @@ And connect to cloud using <a href="https://www.chiark.greenend.org.uk/~sgtatham
 
 | Host Name  | Port    | Name |
 | ----------- | ----------- | ----------- |
-|workshop@35.202.72.121 |Port - 33001	 | 	nani |
-|workshop@35.226.173.52 |Port - 33001	 | 	dasuklang |
-|workshop@35.226.37.125 |Port - 33001	 | 	ashish |
-|workshop@35.226.79.124 |Port - 33001	 | 	kuntala |
-|workshop@35.238.138.98 |Port - 33001	 | 	lastborn |
-|workshop@35.192.121.23 |Port - 33001	 | 	narjia |
-|workshop@35.197.111.89 |Port - 33001	 | 	elangbam |
-|workshop@35.230.25.157 |Port - 33001	 | 	sanborlang |
-|workshop@35.227.153.240 |Port - 33001	 | 	shaban |
-|workshop@35.233.233.23 |Port - 33001	 | 	prasenjit |
-|workshop@35.233.234.169 |Port - 33001	 | 	kanhu |
-|workshop@35.230.46.173 |Port - 33001	 | 	suman |
-|workshop@35.236.18.150 |Port - 33001	 | 	zoliansanga |
-|workshop@35.236.38.198 |Port - 33001	 | 	kristi |
-|workshop@35.236.19.178 |Port - 33001	 | 	abbas |
-|workshop@35.236.9.101 |Port - 33001	 | 	annushree |
-|workshop@35.236.44.120 |Port - 33001	 | 	roselin |
-|workshop@35.236.86.28 |Port - 33001	 | 	creaminar |
-|workshop@35.236.75.108 |Port - 33001	 | 	debanjan |
-|workshop@35.236.32.33 |Port - 33001	 | 	lily |
-|workshop@35.229.100.32 |Port - 33001	 | 	chetia |
-|workshop@104.196.190.75 |Port - 33001	 | 	manish |
-|workshop@35.243.178.173 |Port - 33001	 | 	sabari |
-|workshop@35.196.228.237 |Port - 33001	 | 	anurag |
-|workshop@35.237.171.221 |Port - 33001	 | 	bak|
-
+|workshop@35.202.72.121 |33001	 | 	nani |
+|workshop@35.226.173.52 |33001	 | 	dasuklang |
+|workshop@35.226.37.125 |33001	 | 	ashish |
+|workshop@35.226.79.124 |33001	 | 	kuntala |
+|workshop@35.238.138.98 |33001	 | 	lastborn |
+|workshop@35.192.121.23 |33001	 | 	narjia |
+|workshop@35.197.111.89 |33001	 | 	elangbam |
+|workshop@35.230.25.157 |33001	 | 	sanborlang |
+|workshop@35.227.153.240 |33001	 | 	shaban |
+|workshop@35.233.233.23 |33001	 | 	prasenjit |
+|workshop@35.233.234.169 |33001	 | 	kanhu |
+|workshop@35.230.46.173 |33001	 | 	suman |
+|workshop@35.236.18.150 |33001	 | 	zoliansanga |
+|workshop@35.236.38.198 |33001	 | 	kristi |
+|workshop@35.236.19.178 |33001	 | 	abbas |
+|workshop@35.236.9.101 |33001	 | 	annushree |
+|workshop@35.236.44.120 |33001	 | 	roselin |
+|workshop@35.236.86.28 |33001	 | 	creaminar |
+|workshop@35.236.75.108 |33001	 | 	debanjan |
+|workshop@35.236.32.33 |33001	 | 	lily |
+|workshop@35.229.100.32 |33001	 | 	chetia |
+|workshop@104.196.190.75 |33001	 | 	manish |
+|workshop@35.243.178.173 |33001	 | 	sabari |
+|workshop@35.196.228.237 |33001	 | 	anurag |
+|workshop@35.237.171.221 |33001	 | 	bak|
 #### For Linux and Mac users
 Download the ssh key to your current directory
 
