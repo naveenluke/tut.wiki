@@ -22,6 +22,8 @@ Open Terminal
 
 Right click <a href="https://raw.githubusercontent.com/naveenluke/tut/master/svr-ssh-key">here</a> and choose `save file as` to download ssh key
 
+And connect to cloud using <a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html">Putty</a> and follow the instructions <a href="https://cloud.google.com/compute/docs/instances/connecting-advanced">here</a>.
+
 | ssh access      | Name |
 | ----------- | ----------- |
 |ssh -i svr-ssh-key workshop@35.202.72.121 -p 33001	 | 	nani |
