@@ -17,7 +17,7 @@ Right click <a href="https://raw.githubusercontent.com/naveenluke/tut/master/svr
 
 And connect to cloud using <a href="https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html">Putty</a> and follow the instructions <a href="https://cloud.google.com/compute/docs/instances/connecting-advanced">here</a>.
 
-| ssh access  | Port    | Name |
+| Host Name  | Port    | Name |
 | ----------- | ----------- | ----------- |
 |workshop@35.202.72.121 |Port - 33001	 | 	nani |
 |workshop@35.226.173.52 |Port - 33001	 | 	dasuklang |
