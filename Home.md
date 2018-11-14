@@ -11,9 +11,16 @@ Malachi Griffith\*, Jason R. Walker, Nicholas C. Spies, Benjamin J. Ainscough, O
 
 ## Google cloud access
 
+#### For Linux and Mac users
 Download the ssh key to your current directory
 
+Open Terminal
+
 `wget https://raw.githubusercontent.com/naveenluke/tut/master/svr-ssh-key`
+
+#### For Windows users
+
+Right click <a href="https://raw.githubusercontent.com/naveenluke/tut/master/svr-ssh-key">here</a> and choose `save file as` to download ssh key
 
 | ssh access      | Name |
 | ----------- | ----------- |
