@@ -187,6 +187,13 @@ x[ x > 6 ] = 0
 x
 ```
 
+List Subsetting
+```R
+lst = list(a=1:3, b = "ciao", c = sqrt)
+lst[1]
+lst[[1]]
+```
+
 String function
 ```R
 s <- c("apple", "banana", "lychee")
