@@ -1,4 +1,6 @@
-##Google cloud access
+## Google cloud access
+
+### Right click  <a href="https://raw.githubusercontent.com/naveenluke/tut/master/svr-ssh-key">here</a> and select `save as` to download the ssh key to your home directory `~`
 
 | ssh access      | Name |
 | ----------- | ----------- |
