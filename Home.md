@@ -1,3 +1,33 @@
+##Google cloud access
+
+
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.202.72.121 -p 33001	 | 	nani |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.226.173.52 -p 33001	 | 	dasuklang |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.226.37.125 -p 33001	 | 	ashish |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.226.79.124 -p 33001	 | 	kuntala |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.238.138.98 -p 33001	 | 	lastborn |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.192.121.23 -p 33001	 | 	narjia |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.197.111.89 -p 33001	 | 	elangbam |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.230.25.157 -p 33001	 | 	sanborlang |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.227.153.240 -p 33001	 | 	shaban |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.233.233.23 -p 33001	 | 	prasenjit |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.233.234.169 -p 33001	 | 	kanhu |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.230.46.173 -p 33001	 | 	suman |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.18.150 -p 33001	 | 	zoliansanga |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.38.198 -p 33001	 | 	kristi |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.19.178 -p 33001	 | 	abbas |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.9.101 -p 33001	 | 	annushree |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.44.120 -p 33001	 | 	roselin |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.86.28 -p 33001	 | 	creaminar |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.75.108 -p 33001	 | 	debanjan |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.236.32.33 -p 33001	 | 	lily |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.229.100.32 -p 33001	 | 	chetia |
+|ssh -i ~/.ssh/svr-ssh-key workshop@104.196.190.75 -p 33001	 | 	manish |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.243.178.173 -p 33001	 | 	sabari |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.196.228.237 -p 33001	 | 	anurag |
+|ssh -i ~/.ssh/svr-ssh-key workshop@35.237.171.221 -p 33001	 | 	bak| 
+
+
 ## Table of Contents
 <ol start="0">
   <li><strong>Module 0 - Introduction to Unix and R</strong></li>
