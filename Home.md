@@ -1,3 +1,14 @@
+# RNA-Seq Workshop NEHU, Tutorial
+
+An educational tutorial and working demonstration pipeline for RNA-seq analysis including an introduction to: Next generation sequence file formats, reference genomes, gene annotation, expression analysis, differential expression analysis, alternative splicing analysis, data visualization, and interpretation.
+
+Acknowledgements:
+This tutorial page is partially forked and modified from <a href="https://github.com/griffithlab/rnaseq_tutorial/wiki">RNA-seq tutorial wiki</a> to stick with the workshop schedule.
+
+Citation:
+Malachi Griffith\*, Jason R. Walker, Nicholas C. Spies, Benjamin J. Ainscough, Obi L. Griffith\*. 2015. <a href="http://dx.doi.org/10.1371/journal.pcbi.1004393">Informatics for RNA-seq: A web resource for analysis on the cloud</a>. PLoS Comp Biol. 11(8):e1004393.
+
+
 ## Google cloud access
 
 Right click  <a href="https://raw.githubusercontent.com/naveenluke/tut/master/svr-ssh-key">here</a> and select `save link as` to download the ssh key to your home directory `~`
