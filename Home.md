@@ -1,5 +1,9 @@
 ##Google cloud access
 
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 
 |ssh -i ~/.ssh/svr-ssh-key workshop@35.202.72.121 -p 33001	 | 	nani |
 |ssh -i ~/.ssh/svr-ssh-key workshop@35.226.173.52 -p 33001	 | 	dasuklang |
