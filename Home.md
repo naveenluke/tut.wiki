@@ -54,32 +54,31 @@ Open Terminal
 
 | ssh access      | Name |
 | ----------- | ----------- |
-|ssh -i svr-ssh-key workshop@35.202.72.121 -p 33001	 | 	nani |
-|ssh -i svr-ssh-key workshop@35.226.173.52 -p 33001	 | 	dasuklang |
-|ssh -i svr-ssh-key workshop@35.226.37.125 -p 33001	 | 	ashish |
-|ssh -i svr-ssh-key workshop@35.226.79.124 -p 33001	 | 	kuntala |
-|ssh -i svr-ssh-key workshop@35.238.138.98 -p 33001	 | 	lastborn |
-|ssh -i svr-ssh-key workshop@35.192.121.23 -p 33001	 | 	narjia |
-|ssh -i svr-ssh-key workshop@35.197.111.89 -p 33001	 | 	elangbam |
-|ssh -i svr-ssh-key workshop@35.230.25.157 -p 33001	 | 	sanborlang |
-|ssh -i svr-ssh-key workshop@35.227.153.240 -p 33001	 | 	shaban |
-|ssh -i svr-ssh-key workshop@35.233.233.23 -p 33001	 | 	prasenjit |
-|ssh -i svr-ssh-key workshop@35.233.234.169 -p 33001	 | 	kanhu |
-|ssh -i svr-ssh-key workshop@35.230.46.173 -p 33001	 | 	suman |
-|ssh -i svr-ssh-key workshop@35.236.18.150 -p 33001	 | 	zoliansanga |
-|ssh -i svr-ssh-key workshop@35.236.38.198 -p 33001	 | 	kristi |
-|ssh -i svr-ssh-key workshop@35.236.19.178 -p 33001	 | 	abbas |
-|ssh -i svr-ssh-key workshop@35.236.9.101 -p 33001	 | 	annushree |
-|ssh -i svr-ssh-key workshop@35.236.44.120 -p 33001	 | 	roselin |
-|ssh -i svr-ssh-key workshop@35.236.86.28 -p 33001	 | 	creaminar |
-|ssh -i svr-ssh-key workshop@35.236.75.108 -p 33001	 | 	debanjan |
-|ssh -i svr-ssh-key workshop@35.236.32.33 -p 33001	 | 	lily |
-|ssh -i svr-ssh-key workshop@35.229.100.32 -p 33001	 | 	chetia |
-|ssh -i svr-ssh-key workshop@104.196.190.75 -p 33001	 | 	manish |
-|ssh -i svr-ssh-key workshop@35.243.178.173 -p 33001	 | 	sabari |
-|ssh -i svr-ssh-key workshop@35.196.228.237 -p 33001	 | 	anurag |
-|ssh -i svr-ssh-key workshop@35.237.171.221 -p 33001	 | 	bak|
-
+|ssh -i svr-ssh-key workshop@35.224.39.202  -p 33001	 | 	nani |
+|ssh -i svr-ssh-key workshop@35.202.82.211 -p 33001	 | 	dasuklang |
+|ssh -i svr-ssh-key workshop@104.197.60.185 -p 33001	 | 	ashish |
+|ssh -i svr-ssh-key workshop@35.225.235.142 -p 33001	 | 	kuntala |
+|ssh -i svr-ssh-key workshop@35.238.116.5 -p 33001	 | 	lastborn |
+|ssh -i svr-ssh-key workshop@35.226.83.212 -p 33001	 | 	narjia |
+|ssh -i svr-ssh-key workshop@35.233.171.101 -p 33001	 | 	elangbam |
+|ssh -i svr-ssh-key workshop@35.227.168.250 -p 33001	 | 	sanborlang |
+|ssh -i svr-ssh-key workshop@35.230.46.173 -p 33001	 | 	shaban |
+|ssh -i svr-ssh-key workshop@35.230.25.157 -p 33001	 | 	prasenjit |
+|ssh -i svr-ssh-key workshop@35.233.233.23 -p 33001	 | 	kanhu |
+|ssh -i svr-ssh-key workshop@35.197.111.89 -p 33001	 | 	suman |
+|ssh -i svr-ssh-key workshop@35.236.109.122 -p 33001	 | 	zoliansanga |
+|ssh -i svr-ssh-key workshop@35.236.19.178 -p 33001	 | 	kristi |
+|ssh -i svr-ssh-key workshop@35.236.18.150 -p 33001	 | 	abbas |
+|ssh -i svr-ssh-key workshop@35.236.63.253 -p 33001	 | 	annushree |
+|ssh -i svr-ssh-key workshop@35.236.75.108 -p 33001	 | 	roselin |
+|ssh -i svr-ssh-key workshop@35.236.38.198 -p 33001	 | 	creaminar |
+|ssh -i svr-ssh-key workshop@35.236.25.72 -p 33001	 | 	debanjan |
+|ssh -i svr-ssh-key workshop@35.235.81.239 -p 33001	 | 	lily |
+|ssh -i svr-ssh-key workshop@35.237.179.13 -p 33001	 | 	chetia |
+|ssh -i svr-ssh-key workshop@35.231.165.124 -p 33001	 | 	manish |
+|ssh -i svr-ssh-key workshop@35.243.155.215 -p 33001	 | 	sabari |
+|ssh -i svr-ssh-key workshop@35.229.100.32 -p 33001	 | 	anurag |
+|ssh -i svr-ssh-key workshop@104.196.190.75 -p 33001	 | 	bak|
 
 ## Table of Contents
 <ol start="0">
