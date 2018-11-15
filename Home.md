@@ -85,6 +85,11 @@ Open Terminal
 |ssh -i svr-ssh-key workshop@35.243.155.215 -p 33001	 | 	sabari |
 |ssh -i svr-ssh-key workshop@35.229.100.32 -p 33001	 | 	anurag |
 |ssh -i svr-ssh-key workshop@104.196.190.75 -p 33001	 | 	bak|
+|ssh -i svr-ssh-key workshop@35.201.5.158 -p 33001 | unused1|
+|ssh -i svr-ssh-key workshop@35.189.56.129 -p 33001 | unused2|
+|ssh -i svr-ssh-key workshop@35.189.50.217 -p 33001 | unused3|
+|ssh -i svr-ssh-key workshop@35.201.3.192 -p 33001 | unused4|
+|ssh -i svr-ssh-key workshop@35.197.169.169 -p 33001 | unused5|
 
 ## Table of Contents
 <ol start="0">
