@@ -64,7 +64,7 @@ Thought-provoking question goes here
 
 This tutorial was intended for **IGV v2.3**, which is available on the [IGV Download](http://www.broadinstitute.org/software/igv/download) page. It is *strongly* recommended that you use this version.
 
-##Download link 
+## Download link 
 `http://data.broadinstitute.org/igv/projects/downloads/2.3/IGV_Win_2.3.97.zip`
 
 ### Data Set for IGV
