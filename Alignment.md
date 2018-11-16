@@ -86,12 +86,12 @@ Convert HISAT2 sam files to bam files and sort by aligned position
 
 ```bash
 
-samtools sort -@ 8 -o UHR_Rep1.bam UHR_Rep1.sam
-samtools sort -@ 8 -o UHR_Rep2.bam UHR_Rep2.sam 
-samtools sort -@ 8 -o UHR_Rep3.bam UHR_Rep3.sam 
-samtools sort -@ 8 -o HBR_Rep1.bam HBR_Rep1.sam
-samtools sort -@ 8 -o HBR_Rep2.bam HBR_Rep2.sam
-samtools sort -@ 8 -o HBR_Rep3.bam HBR_Rep3.sam
+samtools sort -@ 2 -o UHR_Rep1.bam UHR_Rep1.sam
+samtools sort -@ 2 -o UHR_Rep2.bam UHR_Rep2.sam 
+samtools sort -@ 2 -o UHR_Rep3.bam UHR_Rep3.sam 
+samtools sort -@ 2 -o HBR_Rep1.bam HBR_Rep1.sam
+samtools sort -@ 2 -o HBR_Rep2.bam HBR_Rep2.sam
+samtools sort -@ 2 -o HBR_Rep3.bam HBR_Rep3.sam
 
 ```
 
