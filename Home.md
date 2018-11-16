@@ -19,36 +19,37 @@ And connect to cloud using <a href="https://www.chiark.greenend.org.uk/~sgtatham
 
 | Host Name  | Port    | Name |
 | ----------- | ----------- | ----------- |
-| workshop@104.196.190.75  | nani |
-| workshop@35.237.179.13  | dasuklang |
-| workshop@35.243.229.67  | ashish |
-| workshop@35.227.124.219  | kuntala |
-| workshop@35.196.228.237  | lastborn |
-| workshop@35.190.191.182  | narjia |
-| workshop@35.243.155.215  | elangbam |
-| workshop@35.185.118.200  | sanborlang |
-| workshop@35.245.232.155  | shaban |
-| workshop@35.245.213.253  | prasenjit |
-| workshop@35.245.125.29  | kanhu |
-| workshop@35.245.60.53  | suman |
-| workshop@35.245.160.229  | zoliansanga |
-| workshop@35.245.17.92  | kristi |
-| workshop@35.245.118.158  | abbas |
-| workshop@35.245.13.9  | annushree |
-| workshop@35.230.46.173  | roselin |
-| workshop@35.233.233.23  | creaminar |
-| workshop@35.233.218.244  | debanjan |
-| workshop@35.233.150.250  | lily |
-| workshop@35.197.111.89  | chetia |
-| workshop@35.227.153.240  | manish |
-| workshop@35.233.221.70  | sabari |
-| workshop@35.233.234.169  | anurag |
-| workshop@35.236.18.150  | bak|
-| workshop@35.236.75.108  | unused1|
-| workshop@35.236.44.120  | unused2|
-| workshop@35.236.109.206  | unused3|
-| workshop@35.236.63.253  | unused4|
-| workshop@35.236.38.198  | unused5|
+| workshop@104.196.190.75| 33001 |nani |
+| workshop@35.237.179.13| 33001 |dasuklang |
+| workshop@35.243.229.67| 33001 |ashish |
+| workshop@35.227.124.219| 33001 |kuntala |
+| workshop@35.196.228.237| 33001 |lastborn |
+| workshop@35.190.191.182| 33001 |narjia |
+| workshop@35.243.155.215| 33001 |elangbam |
+| workshop@35.185.118.200| 33001 |sanborlang |
+| workshop@35.245.232.155| 33001 |shaban |
+| workshop@35.245.213.253| 33001 |prasenjit |
+| workshop@35.245.125.29| 33001 |kanhu |
+| workshop@35.245.60.53| 33001 |suman |
+| workshop@35.245.160.229| 33001 |zoliansanga |
+| workshop@35.245.17.92| 33001 |kristi |
+| workshop@35.245.118.158| 33001 |abbas |
+| workshop@35.245.13.9| 33001 |annushree |
+| workshop@35.230.46.173| 33001 |roselin |
+| workshop@35.233.233.23| 33001 |creaminar |
+| workshop@35.233.218.244| 33001 |debanjan |
+| workshop@35.233.150.250| 33001 |lily |
+| workshop@35.197.111.89| 33001 |chetia |
+| workshop@35.227.153.240| 33001 |manish |
+| workshop@35.233.221.70| 33001 |sabari |
+| workshop@35.233.234.169| 33001 |anurag |
+| workshop@35.236.18.150| 33001 |bak|
+| workshop@35.236.75.108| 33001 |unused1|
+| workshop@35.236.44.120| 33001 |unused2|
+| workshop@35.236.109.206| 33001 |unused3|
+| workshop@35.236.63.253| 33001 |unused4|
+| workshop@35.236.38.198| 33001 |unused5|
+
 
 
 #### For Linux and Mac users
