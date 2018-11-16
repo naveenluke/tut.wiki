@@ -62,37 +62,36 @@ Open Terminal
 
 | ssh access      | Name |
 | ----------- | ----------- |
-|ssh -i svr-ssh-key workshop@104.196.190.75  | nani |
-|ssh -i svr-ssh-key workshop@35.237.179.13  | dasuklang |
-|ssh -i svr-ssh-key workshop@35.243.229.67  | ashish |
-|ssh -i svr-ssh-key workshop@35.227.124.219  | kuntala |
-|ssh -i svr-ssh-key workshop@35.196.228.237  | lastborn |
-|ssh -i svr-ssh-key workshop@35.190.191.182  | narjia |
-|ssh -i svr-ssh-key workshop@35.243.155.215  | elangbam |
-|ssh -i svr-ssh-key workshop@35.185.118.200  | sanborlang |
-|ssh -i svr-ssh-key workshop@35.245.232.155  | shaban |
-|ssh -i svr-ssh-key workshop@35.245.213.253  | prasenjit |
-|ssh -i svr-ssh-key workshop@35.245.125.29  | kanhu |
-|ssh -i svr-ssh-key workshop@35.245.60.53  | suman |
-|ssh -i svr-ssh-key workshop@35.245.160.229  | zoliansanga |
-|ssh -i svr-ssh-key workshop@35.245.17.92  | kristi |
-|ssh -i svr-ssh-key workshop@35.245.118.158  | abbas |
-|ssh -i svr-ssh-key workshop@35.245.13.9  | annushree |
-|ssh -i svr-ssh-key workshop@35.230.46.173  | roselin |
-|ssh -i svr-ssh-key workshop@35.233.233.23  | creaminar |
-|ssh -i svr-ssh-key workshop@35.233.218.244  | debanjan |
-|ssh -i svr-ssh-key workshop@35.233.150.250  | lily |
-|ssh -i svr-ssh-key workshop@35.197.111.89  | chetia |
-|ssh -i svr-ssh-key workshop@35.227.153.240  | manish |
-|ssh -i svr-ssh-key workshop@35.233.221.70  | sabari |
-|ssh -i svr-ssh-key workshop@35.233.234.169  | anurag |
-|ssh -i svr-ssh-key workshop@35.236.18.150  | bak|
-|ssh -i svr-ssh-key workshop@35.236.75.108  | unused1|
-|ssh -i svr-ssh-key workshop@35.236.44.120  | unused2|
-|ssh -i svr-ssh-key workshop@35.236.109.206  | unused3|
-|ssh -i svr-ssh-key workshop@35.236.63.253  | unused4|
-|ssh -i svr-ssh-key workshop@35.236.38.198  | unused5|
-
+|ssh -i svr-ssh-key workshop@104.196.190.75 -p 33001 |nani |
+|ssh -i svr-ssh-key workshop@35.237.179.13 -p 33001 |dasuklang |
+|ssh -i svr-ssh-key workshop@35.243.229.67 -p 33001 |ashish |
+|ssh -i svr-ssh-key workshop@35.227.124.219 -p 33001 |kuntala |
+|ssh -i svr-ssh-key workshop@35.196.228.237 -p 33001 |lastborn |
+|ssh -i svr-ssh-key workshop@35.190.191.182 -p 33001 |narjia |
+|ssh -i svr-ssh-key workshop@35.243.155.215 -p 33001 |elangbam |
+|ssh -i svr-ssh-key workshop@35.185.118.200 -p 33001 |sanborlang |
+|ssh -i svr-ssh-key workshop@35.245.232.155 -p 33001 |shaban |
+|ssh -i svr-ssh-key workshop@35.245.213.253 -p 33001 |prasenjit |
+|ssh -i svr-ssh-key workshop@35.245.125.29 -p 33001 |kanhu |
+|ssh -i svr-ssh-key workshop@35.245.60.53 -p 33001 |suman |
+|ssh -i svr-ssh-key workshop@35.245.160.229 -p 33001 |zoliansanga |
+|ssh -i svr-ssh-key workshop@35.245.17.92 -p 33001 |kristi |
+|ssh -i svr-ssh-key workshop@35.245.118.158 -p 33001 |abbas |
+|ssh -i svr-ssh-key workshop@35.245.13.9 -p 33001 |annushree |
+|ssh -i svr-ssh-key workshop@35.230.46.173 -p 33001 |roselin |
+|ssh -i svr-ssh-key workshop@35.233.233.23 -p 33001 |creaminar |
+|ssh -i svr-ssh-key workshop@35.233.218.244 -p 33001 |debanjan |
+|ssh -i svr-ssh-key workshop@35.233.150.250 -p 33001 |lily |
+|ssh -i svr-ssh-key workshop@35.197.111.89 -p 33001 |chetia |
+|ssh -i svr-ssh-key workshop@35.227.153.240 -p 33001 |manish |
+|ssh -i svr-ssh-key workshop@35.233.221.70 -p 33001 |sabari |
+|ssh -i svr-ssh-key workshop@35.233.234.169 -p 33001 |anurag |
+|ssh -i svr-ssh-key workshop@35.236.18.150 -p 33001 |bak|
+|ssh -i svr-ssh-key workshop@35.236.75.108 -p 33001 |unused1|
+|ssh -i svr-ssh-key workshop@35.236.44.120 -p 33001 |unused2|
+|ssh -i svr-ssh-key workshop@35.236.109.206 -p 33001 |unused3|
+|ssh -i svr-ssh-key workshop@35.236.63.253 -p 33001 |unused4|
+|ssh -i svr-ssh-key workshop@35.236.38.198 -p 33001 |unused5|
 ## Table of Contents
 <ol start="0">
   <li><strong>Module 0 - Introduction to Unix and R</strong></li>
