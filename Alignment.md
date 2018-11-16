@@ -32,7 +32,7 @@ hisat2 [options]* -x <ht2-idx> {-1 <m1> -2 <m2> | -U <r> | --sra-acc <SRA access
 
 Extra options specified below:
 
-* '-p 8' tells HISAT2 to use eight CPUs for bowtie alignments.
+* '-p 2' tells HISAT2 to use two CPUs for bowtie alignments.
 * '--rna-strandness RF' specifies strandness of RNAseq library. We will specify RF since the TruSeq strand-specific library was used to make these libraries. See <a href="https://github.com/viv3kanand/Workshop-NEHU/blob/master/Workshop%20materials/Supplementary/Supplementary%201.md">here</a> for options.
 * '--rg-id $ID' specifies a read group ID that is a unique identifier.
 * '--rg SM:$SAMPLE_NAME' specifies a read group sample name. This together with rg-id will allow you to determine which reads came from which sample in the merged bam later on.
