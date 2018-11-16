@@ -2,16 +2,25 @@
 
 # 3-iii. Ballgown DE Visualization
  
-Navigate to the correct directory and then launch R:
+Navigate to the correct directory:
 
 ```bash
 
 cd $RNA_HOME/de/ballgown/ref_only
-R
 
 ```
 
-A separate R tutorial file has been provided in the github repo for part 2 of the tutorial: [Tutorial_Part2_ballgown.R](https://github.com/griffithlab/rnaseq_tutorial/blob/master/scripts/Tutorial_Part2_ballgown.R). Run the R commands detailed in the R script. All results are directed to pdf file(s). The output pdf files can be viewed in your browser at the following urls. Note, you must replace __YOUR_IP_ADDRESS__ with your own amazon instance IP (e.g., 101.0.1.101)).
+A separate R tutorial file has been provided in the github repo for part 2 of the tutorial: [Tutorial_Part2_ballgown.R](https://github.com/griffithlab/rnaseq_tutorial/blob/master/scripts/Tutorial_Part2_ballgown.R). Run the R commands detailed in the R script.
+
+```bash
+
+wget https://raw.githubusercontent.com/griffithlab/rnaseq_tutorial/master/scripts/Tutorial_Part2_ballgown.R
+chmod +x Tutorial_Part2_ballgown.R
+./Tutorial_Part2_ballgown.R
+
+```
+
+All results are directed to pdf file(s). The output pdf files can be viewed in your browser at the following urls.
 
 * http://__YOUR_IP_ADDRESS__/rnaseq/de/ballgown/ref_only/Tutorial_Part2_ballgown_output.pdf
 	
@@ -34,11 +43,17 @@ Expression and differential expression files will be read into R. The R analysis
 ```bash
 
 cd $RNA_HOME/de/ballgown/ref_only/
-R
 
 ```
 
 A separate R file has been provided in the github repo for part 3 of the tutorial: [Tutorial_Supplementary_R.R](https://github.com/griffithlab/rnaseq_tutorial/blob/master/scripts/Tutorial_Supplementary_R.R). Run the R commands detailed in the R script above. 
+
+```bash
+wget https://raw.githubusercontent.com/griffithlab/rnaseq_tutorial/master/scripts/Tutorial_Supplementary_R.R
+chmod +x Tutorial_Supplementary_R.R
+./Tutorial_Supplementary_R.R
+
+```
 
 The output file can be viewed in your browser at the following url. Note, you must replace __YOUR_IP_ADDRESS__ with your own amazon instance IP (e.g., 101.0.1.101)).
 * http://__YOUR_IP_ADDRESS__/rnaseq/de/ballgown/ref_only/Tutorial_Part3_Supplementary_R_output.pdf
