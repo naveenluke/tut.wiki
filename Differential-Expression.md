@@ -135,15 +135,18 @@ cut -f 2 ENSG_ID2Name.txt | sort | uniq -c | sort -r | head
 
 ```
 
-Launch R:
+
+
+A separate R tutorial file has been provided in the github repo for part 4 of the tutorial: [Tutorial_edgeR.R](https://github.com/griffithlab/rnaseq_tutorial/blob/master/scripts/Tutorial_edgeR.R). Run the R commands in R or run the following commands in bash
 
 ```bash
 
-R
+wget https://raw.githubusercontent.com/griffithlab/rnaseq_tutorial/master/scripts/Tutorial_edgeR.R
+chmod +x Tutorial_edgeR.R
+./Tutorial_edgeR.R
 
 ```
 
-A separate R tutorial file has been provided in the github repo for part 4 of the tutorial: [Tutorial_edgeR.R](https://github.com/griffithlab/rnaseq_tutorial/blob/master/scripts/Tutorial_edgeR.R). Run the R commands in this file.
 
 Once you have run the edgeR tutorial, compare the sigDE genes to those saved earlier from cuffdiff:
 
