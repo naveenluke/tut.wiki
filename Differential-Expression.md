@@ -32,7 +32,7 @@ A separate R tutorial file has been provided in the github repo for part 1 of th
 ```bash
 wget https://raw.githubusercontent.com/griffithlab/rnaseq_tutorial/master/scripts/Tutorial_Part1_ballgown.R
 chmod +x Tutorial_Part1_ballgown.R
-./Tutorial_Part1_ballgown.R
+Rscript Tutorial_Part1_ballgown.R
 
 ```
 
