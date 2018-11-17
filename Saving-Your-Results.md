@@ -6,7 +6,7 @@ First package and compress all of the directories and files in the ‘rnaseq’ 
 
 ```bash
 
-cd /home/ubuntu/workspace/
+cd /home/workspace/rnaseq
 tar -czvf rnaseq_tutorial.tar.gz rnaseq/
 
 ```
